@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#07111f" />
+    <title>CyberTrust — Your Digital Safety Companion</title>
+    <meta name="description" content="Learn to spot scams, analyse suspicious messages and links, measure your digital habits and build safer online skills with CyberTrust." />
+    <meta property="og:title" content="CyberTrust — Your Digital Safety Companion" />
+    <meta property="og:description" content="An interactive, privacy-first cyber safety trainer with a scam simulator, threat analyser and learning lab." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.4c0 4.7 3.1 8.2 7.5 9.6 4.4-1.4 7.5-4.9 7.5-9.6V6L12 3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 6 9 6-9 6V6Z"/></symbol>
+      <symbol id="i-scan" viewBox="0 0 24 24"><path d="M8 4H4v4M16 4h4v4M20 16v4h-4M8 20H4v-4M7 12h10"/></symbol>
+      <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 14 4-4M8.5 16.5l-1 1a3.5 3.5 0 0 1-5-5l4-4a3.5 3.5 0 0 1 5 0M15.5 7.5l1-1a3.5 3.5 0 0 1 5 5l-4 4a3.5 3.5 0 0 1-5 0" transform="translate(-.5)"/></symbol>
+      <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 17a8 8 0 1 1 16 0M12 17l4-6M8 19h8"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5v-16ZM20 5.5A2.5 2.5 0 0 0 17.5 3H13v16h4.5a2.5 2.5 0 0 1 2.5 2.5v-16Z"/></symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2.8 20h18.4L12 3Z"/><path d="M12 9v5m0 3v.1"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.1"/></symbol>
+      <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0V4ZM8 6H4v2a4 4 0 0 0 4 4m8-6h4v2a4 4 0 0 1-4 4M12 13v4m-4 4h8m-6-4h4"/></symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5M6.1 8a7 7 0 0 1 11.8-1L20 12M4 12l2.1 5a7 7 0 0 0 11.8-1"/></symbol>
+    </svg>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="CyberTrust home">
+          <span class="brand-mark"><svg><use href="#i-shield" /></svg></span>
+          <span><strong>CyberTrust</strong><small>Your Digital Safety Companion</small></span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#simulator">Simulator</a>
+          <a href="#analyzer">Analyzer</a>
+          <a href="#url-checker">URL Checker</a>
+          <a href="#trust-score">Trust Score</a>
+          <a href="#learning">Learning Lab</a>
+        </nav>
+        <a class="dashboard-link" href="#dashboard"><svg><use href="#i-grid" /></svg><span>My dashboard</span></a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section-shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Cyber safety is a skill. Learn it by doing.</p>
+          <h1 id="hero-title">Think before<br />you <span>click.</span></h1>
+          <p class="hero-lede">Practice spotting real-world scams, check suspicious content and build safer digital habits — all in one private, interactive workspace.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#simulator"><svg><use href="#i-play" /></svg>Start scam simulator</a>
+            <a class="button button-secondary" href="#analyzer">Analyze a message<svg><use href="#i-arrow" /></svg></a>
+          </div>
+          <p class="privacy-note"><svg><use href="#i-lock" /></svg>No sign-up. No uploads. Your progress stays on this device.</p>
+        </div>
+        <div class="hero-visual" aria-label="CyberTrust protection overview">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="shield-core"><svg><use href="#i-shield" /></svg><span>Stay curious.<br />Stay protected.</span></div>
+          <div class="floating-card float-top"><span class="mini-icon safe"><svg><use href="#i-check" /></svg></span><div><strong>Pause. Check. Verify.</strong><small>Three steps before you act</small></div></div>
+          <div class="floating-card float-bottom"><span class="mini-icon"><svg><use href="#i-scan" /></svg></span><div><strong>6 interactive scenarios</strong><small>Learn to spot the red flags</small></div></div>
+        </div>
+        <div class="hero-stats" aria-label="Application highlights">
+          <div><strong>06</strong><span>Scam scenarios</span></div>
+          <div><strong>05</strong><span>Hands-on lessons</span></div>
+          <div><strong>100%</strong><span>On-device analysis</span></div>
+        </div>
+      </section>
+
+      <section class="feature-section section-shell simulator-section" id="simulator" aria-labelledby="simulator-title">
+        <div class="section-heading heading-row">
+          <div><p class="section-kicker">Interactive training · Main demo</p><h2 id="simulator-title">Scam Simulator <span>— Spot the Red Flags</span></h2><p>Would you trust this message? Make the call, then learn exactly what gave it away.</p></div>
+          <div class="demo-label"><span></span>Fictional training messages</div>
+        </div>
+        <div class="simulator-card">
+          <div class="sim-topbar">
+            <div class="sim-progress-copy"><span id="scenario-count">Scenario 1 of 6</span><strong id="sim-category">Fake delivery</strong></div>
+            <div class="sim-score"><svg><use href="#i-trophy" /></svg><span>Score</span><strong id="sim-score">0</strong></div>
+          </div>
+          <div class="progress-track" aria-hidden="true"><span id="sim-progress" style="width: 16.67%"></span></div>
+          <div class="message-stage" id="message-stage">
+            <div class="message-meta"><span class="channel-icon" id="sim-channel-icon">SMS</span><div><strong id="sim-sender">Unknown sender</strong><span id="sim-channel">Text message · Just now</span></div><span class="message-label">Training message</span></div>
+            <div class="message-bubble" id="sim-message"></div>
+            <p class="sim-prompt" id="sim-prompt">What does your instinct say?</p>
+            <div class="sim-choices" id="sim-choices">
+              <button class="choice suspicious-choice" type="button" data-choice="suspicious"><svg><use href="#i-alert" /></svg><span><strong>Looks suspicious</strong><small>I can see warning signs</small></span></button>
+              <button class="choice legitimate-choice" type="button" data-choice="legitimate"><svg><use href="#i-shield" /></svg><span><strong>Looks legitimate</strong><small>I would trust this message</small></span></button>
+            </div>
+            <div class="sim-feedback" id="sim-feedback" hidden aria-live="polite">
+              <div class="feedback-heading"><span id="feedback-icon"></span><div><strong id="feedback-title"></strong><p id="feedback-explanation"></p></div></div>
+              <div class="red-flags"><h3>What to notice</h3><ul id="sim-flags"></ul></div>
+              <p class="safety-tip"><svg><use href="#i-info" /></svg><span><strong>Safety tip:</strong> <span id="sim-tip"></span></span></p>
+              <button class="button button-primary next-scenario" id="next-scenario" type="button">Next scenario<svg><use href="#i-arrow" /></svg></button>
+            </div>
+          </div>
+          <div class="sim-complete" id="sim-complete" hidden aria-live="polite">
+            <span class="completion-icon"><svg><use href="#i-trophy" /></svg></span>
+            <p class="section-kicker">Training complete</p>
+            <h3>You spotted <span id="final-sim-score">0</span> out of 6 correctly.</h3>
+            <p id="sim-complete-copy"></p>
+            <div class="complete-actions"><button class="button button-primary" id="restart-sim" type="button"><svg><use href="#i-refresh" /></svg>Practice again</button><a class="button button-secondary" href="#learning">Continue to Learning Lab</a></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-shell tool-grid">
+        <section class="feature-section tool-card" id="analyzer" aria-labelledby="analyzer-title">
+          <div class="tool-heading"><span class="tool-icon"><svg><use href="#i-scan" /></svg></span><div><p class="section-kicker">Message intelligence</p><h2 id="analyzer-title">Cyber Threat Analyzer</h2></div></div>
+          <p class="tool-intro">Paste a suspicious SMS, email or chat message. Get a clear risk level, the reasons behind it and your next safest step.</p>
+          <div class="engine-label"><svg><use href="#i-info" /></svg>Demo analysis engine · Rule-based checks run on your device</div>
+          <form id="analyzer-form">
+            <label for="message-input">Message to analyze</label>
+            <textarea id="message-input" rows="6" placeholder="Paste the message here — never enter a real password or OTP." required></textarea>
+            <div class="example-row"><span>Try an example:</span><button type="button" class="text-chip" data-message-example="0">Fake internship</button><button type="button" class="text-chip" data-message-example="1">Normal college notice</button></div>
+            <button class="button button-primary full-button" type="submit"><svg><use href="#i-scan" /></svg>Analyze message</button>
+          </form>
+          <div class="analysis-result" id="analysis-result" hidden aria-live="polite">
+            <div class="risk-summary"><div><span>Risk level</span><strong id="message-risk-level">High</strong></div><div class="risk-number"><strong id="message-risk-score">0</strong><span>/100</span></div></div>
+            <div class="risk-meter"><span id="message-risk-meter"></span></div>
+            <div class="result-block"><h3>Why this result?</h3><ul class="finding-list" id="message-findings"></ul></div>
+            <div class="result-block recommendation-block"><h3>What should you do?</h3><ul id="message-recommendations"></ul></div>
+            <p class="result-disclaimer">This educational check can miss new scam tactics. Always verify independently.</p>
+          </div>
+        </section>
+
+        <section class="feature-section tool-card" id="url-checker" aria-labelledby="url-title">
+          <div class="tool-heading"><span class="tool-icon cyan"><svg><use href="#i-link" /></svg></span><div><p class="section-kicker">Link inspection</p><h2 id="url-title">Suspicious URL Checker</h2></div></div>
+          <p class="tool-intro">Inspect a website address for misleading domains, unusual characters, insecure connections and other common warning signs.</p>
+          <div class="engine-label"><svg><use href="#i-info" /></svg>Demo pattern dataset · No live website reputation lookup</div>
+          <form id="url-form">
+            <label for="url-input">Website address</label>
+            <div class="url-input-wrap"><svg><use href="#i-link" /></svg><input id="url-input" type="text" inputmode="url" placeholder="https://example.com" required /></div>
+            <div class="example-row"><span>Try an example:</span><button type="button" class="text-chip" data-url-example="0">Look-alike domain</button><button type="button" class="text-chip" data-url-example="1">Ordinary HTTPS site</button></div>
+            <button class="button button-primary full-button" type="submit"><svg><use href="#i-link" /></svg>Check URL patterns</button>
+          </form>
+          <div class="analysis-result" id="url-result" hidden aria-live="polite">
+            <div class="risk-summary"><div><span>Risk assessment</span><strong id="url-risk-level">Medium</strong></div><div class="risk-number"><strong id="url-risk-score">0</strong><span>/100</span></div></div>
+            <div class="risk-meter"><span id="url-risk-meter"></span></div>
+            <p class="checked-url" id="checked-url"></p>
+            <div class="result-block"><h3>Warning signs &amp; observations</h3><ul class="finding-list" id="url-findings"></ul></div>
+            <p class="safety-tip"><svg><use href="#i-info" /></svg><span id="url-advice"></span></p>
+            <p class="result-disclaimer">A low-risk URL is not proof that a website is safe. Never judge a site by its address alone.</p>
+          </div>
+        </section>
+      </div>
+
+      <section class="feature-section section-shell" id="trust-score" aria-labelledby="trust-title">
+        <div class="section-heading"><p class="section-kicker">Know your digital habits</p><h2 id="trust-title">Your Digital Trust Score</h2><p>Answer six quick questions about your everyday security habits and get practical, personalized next steps.</p></div>
+        <div class="trust-layout">
+          <form id="trust-form" class="trust-form"><div id="trust-questions"></div><p class="form-error" id="trust-error" hidden>Please answer all six questions to calculate your score.</p><button class="button button-primary" type="submit"><svg><use href="#i-gauge" /></svg>Calculate my trust score</button></form>
+          <aside class="trust-result" id="trust-result" aria-live="polite">
+            <p class="section-kicker">Educational self-assessment</p>
+            <div class="score-ring" id="score-ring" style="--score: 0"><div><strong id="trust-score-value">—</strong><span>out of 100</span></div></div>
+            <h3 id="trust-score-label">Your score will appear here</h3>
+            <p id="trust-score-copy">Be honest — this is about finding your next improvement, not being perfect.</p>
+            <div id="trust-suggestions" class="trust-suggestions" hidden><h4>Your highest-impact next steps</h4><ul id="trust-suggestion-list"></ul></div>
+            <p class="result-disclaimer">This is an educational self-assessment, not a professional security audit.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="feature-section section-shell" id="learning" aria-labelledby="learning-title">
+        <div class="section-heading heading-row"><div><p class="section-kicker">Bite-sized cyber skills</p><h2 id="learning-title">Cybersecurity Learning Lab</h2><p>Read a mini-lesson, test your understanding and earn a badge for each topic you complete.</p></div><div class="lab-progress"><strong id="lab-progress-count">0/5</strong><span>badges earned</span></div></div>
+        <div class="learning-layout">
+          <div class="lesson-list" id="lesson-list" role="tablist" aria-label="Cybersecurity lessons"></div>
+          <article class="lesson-content" id="lesson-content" role="tabpanel" aria-live="polite">
+            <div class="lesson-title-row"><span class="lesson-number" id="lesson-number">01</span><div><p class="section-kicker" id="lesson-duration">4 minute lesson</p><h3 id="lesson-title"></h3></div><span class="badge-earned" id="lesson-badge" hidden><svg><use href="#i-trophy" /></svg>Badge earned</span></div>
+            <p class="lesson-summary" id="lesson-summary"></p>
+            <div class="lesson-points" id="lesson-points"></div>
+            <button class="button button-secondary complete-lesson" id="complete-lesson" type="button"><svg><use href="#i-check" /></svg>Mark lesson complete</button>
+            <div class="quiz-card" id="quiz-card">
+              <p class="section-kicker">Quick knowledge check</p>
+              <h4 id="quiz-question"></h4>
+              <div class="quiz-options" id="quiz-options"></div>
+              <div class="quiz-feedback" id="quiz-feedback" hidden aria-live="polite"></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="feature-section section-shell dashboard-section" id="dashboard" aria-labelledby="dashboard-title">
+        <div class="section-heading heading-row"><div><p class="section-kicker">Your private learning space</p><h2 id="dashboard-title">Personal Security Dashboard</h2><p>See your progress and turn good intentions into safer everyday habits.</p></div><span class="local-badge"><svg><use href="#i-lock" /></svg>Saved only in this browser</span></div>
+        <div class="dashboard-stats">
+          <div class="stat-card"><span class="stat-icon"><svg><use href="#i-book" /></svg></span><div><strong id="dash-lessons">0<span>/5</span></strong><p>Lessons completed</p></div></div>
+          <div class="stat-card"><span class="stat-icon cyan"><svg><use href="#i-check" /></svg></span><div><strong id="dash-quiz">—</strong><p>Quiz score</p></div></div>
+          <div class="stat-card"><span class="stat-icon violet"><svg><use href="#i-gauge" /></svg></span><div><strong id="dash-trust">—</strong><p>Digital Trust Score</p></div></div>
+          <div class="stat-card"><span class="stat-icon amber"><svg><use href="#i-trophy" /></svg></span><div><strong id="dash-sim">—</strong><p>Best simulator score</p></div></div>
+        </div>
+        <div class="dashboard-grid">
+          <div class="checklist-card"><div class="card-title-row"><div><p class="section-kicker">Small steps. Real protection.</p><h3>My safety checklist</h3></div><span id="checklist-count">0/6 done</span></div><div id="safety-checklist" class="safety-checklist"></div><div class="checklist-progress"><span id="checklist-progress"></span></div></div>
+          <div class="badges-card"><p class="section-kicker">Your achievement shelf</p><h3>Learning badges</h3><div id="badge-grid" class="badge-grid"></div><p class="badge-empty" id="badge-empty">Complete a lesson in the Learning Lab to earn your first badge.</p></div>
+        </div>
+        <div class="dashboard-footer"><p><svg><use href="#i-info" /></svg>Only lesson progress, quiz answers, checklist choices and scores are saved. Message and URL inputs are never stored.</p><button id="reset-progress" class="reset-button" type="button">Reset my progress</button></div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell"><div class="footer-brand"><span class="brand-mark"><svg><use href="#i-shield" /></svg></span><div><strong>CyberTrust</strong><p>Awareness is your first line of defence.</p></div></div><p>Built for learning · Fictional scenarios · Privacy by design</p><a href="#top">Back to top ↑</a></footer>
+    <noscript><div class="noscript">CyberTrust needs JavaScript for its interactive lessons and checkers. Please enable JavaScript to continue.</div></noscript>
+  </body>
+</html>
